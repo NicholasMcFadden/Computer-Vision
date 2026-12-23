@@ -52,7 +52,7 @@ Pillow==9.4.0
 platformdirs==3.2.0
 plotly==5.14.0
 prompt-toolkit==3.0.38
-protobuf==4.22.1
+protobuf==5.29.6
 psutil==5.9.4
 pure-eval==0.2.2
 pyasn1==0.4.8
